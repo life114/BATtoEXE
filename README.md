@@ -30,7 +30,3 @@ app.ico          程序图标
 ## 重新编译
 
 csc /target:winexe /out:BATtoEXE.exe /win32icon:app.ico /resource:app.ico,app.ico /resource:bat_template.cs,bat_template.cs /r:System.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll BatPack.cs
-
-## 许可
-
-MIT。
